@@ -1,0 +1,11 @@
+pandas
+plotly
+streamlit
+requests
+nest_asyncio
+mcp
+langchain
+langgraph
+langchain-ollama
+langchain-mcp-adapters
+ipykernel
